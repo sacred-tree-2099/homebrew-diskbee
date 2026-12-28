@@ -1,6 +1,6 @@
 cask "diskbee" do
-  version "4.3.6"
-  sha256 "8b008016a6ceff64f107c2c16a610d2151120069964c2f90988545205247b51d"
+  version "4.6.7"
+  sha256 "c7c97fe72d60c3b9662f3221bfde811f516751a451509c7079ef55f06d30859d"
 
   url "https://www.ntfs.pro/download/DiskBee-#{version}.dmg"
   name "DiskBee"
